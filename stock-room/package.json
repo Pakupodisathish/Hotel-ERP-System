@@ -1,0 +1,21 @@
+{
+  "name": "stockroom-root",
+  "version": "1.0.0",
+  "description": "StockRoom Hotel Raw Material Management System",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install && npm install --prefix server && npm install --prefix client",
+    "server": "npm run dev --prefix server",
+    "client": "npm run dev --prefix client",
+    "dev": "concurrently --kill-others \"npm run server\" \"npm run client\"",
+    "build:all": "npm run build --prefix client && npm run build --prefix server"
+  },
+  "dependencies": {
+    "all": "^0.0.0",
+    "big.js": "^7.0.1",
+    "concurrently": "^8.2.2",
+    "tsx": "^4.19.1",
+    "typescript": "^5.3.3",
+    "vite": "^5.1.6"
+  }
+}

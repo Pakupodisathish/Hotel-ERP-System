@@ -1,0 +1,216 @@
+[
+  {
+    "id": "butter_chicken",
+    "name": "Butter Chicken",
+    "category": "Mains",
+    "ingredients": [
+      {
+        "ingredient_id": "chicken",
+        "quantity": 250
+      },
+      {
+        "ingredient_id": "butter",
+        "quantity": 50
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 100
+      },
+      {
+        "ingredient_id": "tomato",
+        "quantity": 150
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 5
+      }
+    ]
+  },
+  {
+    "id": "fried_rice",
+    "name": "Fried Rice",
+    "category": "Mains",
+    "ingredients": [
+      {
+        "ingredient_id": "rice",
+        "quantity": 200
+      },
+      {
+        "ingredient_id": "oil",
+        "quantity": 20
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 50
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 4
+      }
+    ]
+  },
+  {
+    "id": "paneer_curry",
+    "name": "Paneer Curry",
+    "category": "Mains",
+    "ingredients": [
+      {
+        "ingredient_id": "paneer",
+        "quantity": 200
+      },
+      {
+        "ingredient_id": "milk",
+        "quantity": 50
+      },
+      {
+        "ingredient_id": "butter",
+        "quantity": 30
+      },
+      {
+        "ingredient_id": "tomato",
+        "quantity": 100
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 5
+      }
+    ]
+  },
+  {
+    "id": "omelette",
+    "name": "Omelette",
+    "category": "Breakfast",
+    "ingredients": [
+      {
+        "ingredient_id": "egg",
+        "quantity": 2
+      },
+      {
+        "ingredient_id": "oil",
+        "quantity": 10
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 30
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "garlic_bread",
+    "name": "Garlic Bread",
+    "category": "Starters",
+    "ingredients": [
+      {
+        "ingredient_id": "flour",
+        "quantity": 80
+      },
+      {
+        "ingredient_id": "butter",
+        "quantity": 20
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "cheese_sandwich",
+    "name": "Cheese Sandwich",
+    "category": "Breakfast",
+    "ingredients": [
+      {
+        "ingredient_id": "flour",
+        "quantity": 100
+      },
+      {
+        "ingredient_id": "cheese",
+        "quantity": 50
+      },
+      {
+        "ingredient_id": "butter",
+        "quantity": 15
+      }
+    ]
+  },
+  {
+    "id": "tomato_soup",
+    "name": "Tomato Soup",
+    "category": "Starters",
+    "ingredients": [
+      {
+        "ingredient_id": "tomato",
+        "quantity": 250
+      },
+      {
+        "ingredient_id": "butter",
+        "quantity": 15
+      },
+      {
+        "ingredient_id": "milk",
+        "quantity": 50
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "id": "milk_shake",
+    "name": "Milk Shake",
+    "category": "Beverages",
+    "ingredients": [
+      {
+        "ingredient_id": "milk",
+        "quantity": 250
+      },
+      {
+        "ingredient_id": "sugar",
+        "quantity": 20
+      }
+    ]
+  },
+  {
+    "id": "onion_pakora",
+    "name": "Onion Pakora",
+    "category": "Starters",
+    "ingredients": [
+      {
+        "ingredient_id": "onion",
+        "quantity": 150
+      },
+      {
+        "ingredient_id": "flour",
+        "quantity": 50
+      },
+      {
+        "ingredient_id": "oil",
+        "quantity": 50
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "id": "sweet_milk",
+    "name": "Sweet Milk",
+    "category": "Beverages",
+    "ingredients": [
+      {
+        "ingredient_id": "milk",
+        "quantity": 200
+      },
+      {
+        "ingredient_id": "sugar",
+        "quantity": 15
+      }
+    ]
+  }
+]

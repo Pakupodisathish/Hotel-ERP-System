@@ -1,0 +1,4 @@
+@import "tailwindcss";
+
+/* minimal reset so Tailwind controls layout */
+body { margin: 0; }

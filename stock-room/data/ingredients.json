@@ -1,0 +1,223 @@
+[
+  {
+    "id": "chicken",
+    "name": "Chicken",
+    "category": "Meat & Poultry",
+    "base_unit": "g",
+    "purchase_unit": "Case",
+    "conversion_factor": 20000,
+    "par_levels": {
+      "A": 40000,
+      "B": 30000,
+      "C": 20000,
+      "D": 25000
+    },
+    "vendor": "Poultry Prime",
+    "lead_time": 1,
+    "price": 5000
+  },
+  {
+    "id": "rice",
+    "name": "Rice",
+    "category": "Pantry",
+    "base_unit": "g",
+    "purchase_unit": "Bag",
+    "conversion_factor": 25000,
+    "par_levels": {
+      "A": 50000,
+      "B": 40000,
+      "C": 30000,
+      "D": 40000
+    },
+    "vendor": "Rice & Grains Co.",
+    "lead_time": 2,
+    "price": 1500
+  },
+  {
+    "id": "tomato",
+    "name": "Tomato",
+    "category": "Produce",
+    "base_unit": "g",
+    "purchase_unit": "Crate",
+    "conversion_factor": 15000,
+    "par_levels": {
+      "A": 30000,
+      "B": 20000,
+      "C": 15000,
+      "D": 20000
+    },
+    "vendor": "Fresh Farms",
+    "lead_time": 1,
+    "price": 800
+  },
+  {
+    "id": "onion",
+    "name": "Onion",
+    "category": "Produce",
+    "base_unit": "g",
+    "purchase_unit": "Bag",
+    "conversion_factor": 10000,
+    "par_levels": {
+      "A": 30000,
+      "B": 20000,
+      "C": 15000,
+      "D": 20000
+    },
+    "vendor": "Fresh Farms",
+    "lead_time": 1,
+    "price": 400
+  },
+  {
+    "id": "milk",
+    "name": "Milk",
+    "category": "Dairy & Eggs",
+    "base_unit": "ml",
+    "purchase_unit": "Crate",
+    "conversion_factor": 12000,
+    "par_levels": {
+      "A": 24000,
+      "B": 18000,
+      "C": 12000,
+      "D": 18000
+    },
+    "vendor": "Dairy Delights",
+    "lead_time": 1,
+    "price": 720
+  },
+  {
+    "id": "butter",
+    "name": "Butter",
+    "category": "Dairy & Eggs",
+    "base_unit": "g",
+    "purchase_unit": "Box",
+    "conversion_factor": 10000,
+    "par_levels": {
+      "A": 15000,
+      "B": 10000,
+      "C": 8000,
+      "D": 10000
+    },
+    "vendor": "Dairy Delights",
+    "lead_time": 2,
+    "price": 4500
+  },
+  {
+    "id": "oil",
+    "name": "Oil",
+    "category": "Pantry",
+    "base_unit": "ml",
+    "purchase_unit": "Tin",
+    "conversion_factor": 15000,
+    "par_levels": {
+      "A": 30000,
+      "B": 20000,
+      "C": 15000,
+      "D": 20000
+    },
+    "vendor": "Oil Mills Inc.",
+    "lead_time": 3,
+    "price": 2500
+  },
+  {
+    "id": "paneer",
+    "name": "Paneer",
+    "category": "Dairy & Eggs",
+    "base_unit": "g",
+    "purchase_unit": "Box",
+    "conversion_factor": 5000,
+    "par_levels": {
+      "A": 10000,
+      "B": 8000,
+      "C": 5000,
+      "D": 6000
+    },
+    "vendor": "Dairy Delights",
+    "lead_time": 1,
+    "price": 2000
+  },
+  {
+    "id": "egg",
+    "name": "Egg",
+    "category": "Dairy & Eggs",
+    "base_unit": "piece",
+    "purchase_unit": "Flat",
+    "conversion_factor": 30,
+    "par_levels": {
+      "A": 120,
+      "B": 90,
+      "C": 60,
+      "D": 90
+    },
+    "vendor": "Eggspress",
+    "lead_time": 1,
+    "price": 180
+  },
+  {
+    "id": "salt",
+    "name": "Salt",
+    "category": "Pantry",
+    "base_unit": "g",
+    "purchase_unit": "Box",
+    "conversion_factor": 20000,
+    "par_levels": {
+      "A": 20000,
+      "B": 20000,
+      "C": 10000,
+      "D": 10000
+    },
+    "vendor": "Global Spices",
+    "lead_time": 3,
+    "price": 300
+  },
+  {
+    "id": "sugar",
+    "name": "Sugar",
+    "category": "Pantry",
+    "base_unit": "g",
+    "purchase_unit": "Bag",
+    "conversion_factor": 10000,
+    "par_levels": {
+      "A": 20000,
+      "B": 15000,
+      "C": 10000,
+      "D": 12000
+    },
+    "vendor": "Global Spices",
+    "lead_time": 2,
+    "price": 450
+  },
+  {
+    "id": "flour",
+    "name": "Flour",
+    "category": "Pantry",
+    "base_unit": "g",
+    "purchase_unit": "Bag",
+    "conversion_factor": 15000,
+    "par_levels": {
+      "A": 30000,
+      "B": 20000,
+      "C": 15000,
+      "D": 20000
+    },
+    "vendor": "Grain Flour Co.",
+    "lead_time": 2,
+    "price": 600
+  },
+  {
+    "id": "cheese",
+    "name": "Cheese",
+    "category": "Dairy & Eggs",
+    "base_unit": "g",
+    "purchase_unit": "Box",
+    "conversion_factor": 5000,
+    "par_levels": {
+      "A": 10000,
+      "B": 8000,
+      "C": 5000,
+      "D": 8000
+    },
+    "vendor": "Dairy Delights",
+    "lead_time": 2,
+    "price": 3000
+  }
+]

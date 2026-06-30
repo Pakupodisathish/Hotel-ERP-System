@@ -1,0 +1,26 @@
+[
+  {
+    "id": "store_keeper",
+    "name": "Kavitha",
+    "role": "Store Keeper",
+    "password": "kavitha123"
+  },
+  {
+    "id": "head_chef",
+    "name": "Ramesh",
+    "role": "Head Chef",
+    "password": "ramesh123"
+  },
+  {
+    "id": "fb_manager",
+    "name": "Arjun",
+    "role": "F&B Manager",
+    "password": "arjun123"
+  },
+  {
+    "id": "purchase_manager",
+    "name": "Meena",
+    "role": "Purchase Manager",
+    "password": "meena123"
+  }
+]
